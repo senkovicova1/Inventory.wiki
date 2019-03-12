@@ -6,6 +6,9 @@
 * sidebar: vypisuje iba inventare, ktore ma k dispozicii dany user
 * addInventory: moznost vytvorit novy inventar - zada sa nazov a notes k inventaru
 
+## 29.02.2019-02.03.2019
+* dokoncenie zvysnych crudov
+
 ## NOTES
 * akordion komponent z NativeBase nefunguje, pravila som si vlastny
 * ** zatial vyberane ingrediencie musia uz existovat (aj ked ich mnozstvo v inventaroch je 0), casom by som rada pridala moznost zadat ingredienciu, ktora este v zozname ingrediencii nie je
