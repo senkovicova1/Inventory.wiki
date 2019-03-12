@@ -7,7 +7,7 @@
 * addInventory: moznost vytvorit novy inventar - zada sa nazov a notes k inventaru
 
 ## 29.02.2019-02.03.2019
-* dokoncenie zvysnych crudov
+* dokoncenie zvysnych crudov (editInventory, detailInventory, addIngredient - bez react-native-camera, drobne upravy ostatnych crudov)
 
 ## NOTES
 * akordion komponent z NativeBase nefunguje, pravila som si vlastny
