@@ -1,0 +1,1 @@
+Umožniť pridávať fotky do db.
