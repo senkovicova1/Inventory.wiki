@@ -9,3 +9,6 @@ Do aplikácie sa dá prihlásiť dvomi spôsobmi, buď cez FB (React Native FBSD
 * pomocou https://github.com/facebook/react-native-fbsdk
 * funguje aj log in/out, user ostane prihlásený aj po vypnutí a znovu zapnutí aplikácie
 
+13.-17.03.2019
+Dokončené zakomponovanie React-Redux (https://www.valentinog.com/blog/redux/) - po prihlásení sa údaje o používateľovi uchovajú v store.
+Funguje odhlasovanie aj z Facebook-u aj z Firebase-u.
