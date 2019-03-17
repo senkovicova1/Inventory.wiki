@@ -1,1 +1,0 @@
-Dokončiť GUI do finálnej podoby, vyriešiť vzniknuté errory (ak budú), finálne úpravy crudov a iných prvkov, ak sa ukáže, že bude treba.
