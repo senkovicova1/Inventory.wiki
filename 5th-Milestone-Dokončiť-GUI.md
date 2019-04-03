@@ -1,4 +1,4 @@
-17.03.2019 --
+17.03.2019 - 25.03.2019
 
 Dokončovanaie GUI. 
-Prepísala som súbor styles.js - všetky komponenty majú teraz vzhľad otiaľto + sa trochu upravil a ešte sa aj upravovať bude. Ešte takto chýba doupravovať niekoľko komponentov.
+Upravený súbor style.js - v ňom je celý vzhľad aplikácie. GUI sa ešte bude meniť počas testovania, ale teraz je jednotné.
