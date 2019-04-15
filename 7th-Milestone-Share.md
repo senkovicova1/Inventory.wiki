@@ -1,0 +1,2 @@
+## 27.03.2019 - 19.04.2019
+Zakomponovanie sharovania receptov na facebooku - keďže na to je knižnica, ktorá zvláda aj iné soc. siete, tak sa recept dá zdielať aj na nich (napr. Skype, Discord, Twitter...)
